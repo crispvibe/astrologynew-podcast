@@ -3,7 +3,7 @@
   <channel>
     <title>The Birth Time Problem</title>
     <link>https://astrologynew.com</link>
-    <atom:link href="https://raw.githubusercontent.com/crispvibe/astrologynew-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://crispvibe.github.io/astrologynew-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <description>A short working podcast about the one detail that changes everything else in a chart: the birth time. Each episode takes a single technique, explains what it does, and shows what happens to a reading when the time is off by minutes rather than hours. Techniques covered so far: primary directions, rectification, house systems, tropical versus sidereal zodiacs. Hosted by Mira Chen. The charts are computed in AstrologyNew, a desktop app for macOS, Windows and Linux with a dedicated rectification workspace, five free profiles and a one-time licence: https://astrologynew.com</description>
     <itunes:summary>A short working podcast about the one detail that changes everything else in a chart: the birth time. Each episode takes a single technique, explains what it does, and shows what happens to a reading when the time is off by minutes rather than hours. Techniques covered so far: primary directions, rectification, house systems, tropical versus sidereal zodiacs. Hosted by Mira Chen. The charts are computed in AstrologyNew, a desktop app for macOS, Windows and Linux with a dedicated rectification workspace, five free profiles and a one-time licence: https://astrologynew.com</itunes:summary>
