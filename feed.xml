@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Birth Time Problem</title>
+    <link>https://astrologynew.com</link>
+    <atom:link href="https://raw.githubusercontent.com/crispvibe/astrologynew-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description>A short working podcast about the one detail that changes everything else in a chart: the birth time. Each episode takes a single technique, explains what it does, and shows what happens to a reading when the time is off by minutes rather than hours. Techniques covered so far: primary directions, rectification, house systems, tropical versus sidereal zodiacs. Hosted by Mira Chen. The charts are computed in AstrologyNew, a desktop app for macOS, Windows and Linux with a dedicated rectification workspace, five free profiles and a one-time licence: https://astrologynew.com</description>
+    <itunes:summary>A short working podcast about the one detail that changes everything else in a chart: the birth time. Each episode takes a single technique, explains what it does, and shows what happens to a reading when the time is off by minutes rather than hours. Techniques covered so far: primary directions, rectification, house systems, tropical versus sidereal zodiacs. Hosted by Mira Chen. The charts are computed in AstrologyNew, a desktop app for macOS, Windows and Linux with a dedicated rectification workspace, five free profiles and a one-time licence: https://astrologynew.com</itunes:summary>
+    <itunes:author>Mira Chen</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Religion &amp; Spirituality"/>
+    <itunes:image href="https://raw.githubusercontent.com/crispvibe/astrologynew-podcast/main/cover.jpg"/>
+    <image><url>https://raw.githubusercontent.com/crispvibe/astrologynew-podcast/main/cover.jpg</url><title>The Birth Time Problem</title><link>https://astrologynew.com</link></image>
+    <itunes:owner>
+      <itunes:name>Mira Chen</itunes:name>
+      <itunes:email>augustcode1@gmail.com</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>Ten minutes can move your Ascendant a degree</title>
+      <description>Ten minutes of error in a birth time moves the Ascendant by more than a degree, and any planet sitting near a house cusp can change houses. This episode walks through primary directions and how rectification turns the problem around: take events that already happened, try candidate birth times, and keep the time where the directions line up more than once. Recorded by Mira Chen. The charts in this series are computed in AstrologyNew, a desktop app for macOS, Windows and Linux: https://astrologynew.com</description>
+      <itunes:summary>Ten minutes of error in a birth time moves the Ascendant by more than a degree, and any planet sitting near a house cusp can change houses. This episode walks through primary directions and how rectification turns the problem around: take events that already happened, try candidate birth times, and keep the time where the directions line up more than once. Recorded by Mira Chen. The charts in this series are computed in AstrologyNew, a desktop app for macOS, Windows and Linux: https://astrologynew.com</itunes:summary>
+      <pubDate>Sat, 20 Dec 2026 01:00:00 +0000</pubDate>
+      <guid isPermaLink="false">astrologynew-ep01-birth-time-rectification</guid>
+      <enclosure url="https://raw.githubusercontent.com/crispvibe/astrologynew-podcast/main/ep01-birth-time-rectification.mp3" length="966574" type="audio/mpeg"/>
+      <itunes:duration>00:01:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
